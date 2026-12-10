@@ -22,17 +22,16 @@
     "./package.json": "./package.json"
   },
   "packageManager": "pnpm@11.4.0",
-  "engineStrict": true,
   "devEngines": {
     "runtime": {
       "name": "node",
       "version": "26.5.0",
-      "onFail": "warn"
+      "onFail": "error"
     },
     "packageManager": {
       "name": "pnpm",
       "version": "11.4.0",
-      "onFail": "warn"
+      "onFail": "error"
     }
   },
   "dependencies": {
