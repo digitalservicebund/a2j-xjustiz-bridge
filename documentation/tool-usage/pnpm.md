@@ -26,36 +26,6 @@ polyfills.
 More information about `devEngines` can be found in the
 [pnpm documentation](https://pnpm.io/package_json#devenginesruntime).
 
-Preferred:
-
-```json
-{
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "26.5.0",
-      "onFail": "warn"
-    },
-    "packageManager": {
-      "name": "pnpm",
-      "version": "11.4.0",
-      "onFail": "warn"
-    }
-  }
-}
-```
-
-Avoid:
-
-```json
-{
-  "devEngines": {
-    "node": "26.5.0",
-    "pnpm": "11.4.0"
-  }
-}
-```
-
 ## Usage
 
 Pnpm itself just be used directly as typical. However, it is also explicitly
